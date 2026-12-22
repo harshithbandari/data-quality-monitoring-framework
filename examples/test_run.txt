@@ -1,0 +1,11 @@
+test_gx_baseline_and_incident (test_gx.GXTests.test_gx_baseline_and_incident) ... 
+test_clean_baseline_warmup (test_monitor.MonitorTests.test_clean_baseline_warmup) ... ok
+test_five_defects_detected (test_monitor.MonitorTests.test_five_defects_detected) ... ok
+test_incident_is_excluded_from_volume_baseline (test_monitor.MonitorTests.test_incident_is_excluded_from_volume_baseline) ... ok
+test_missing_schema_fails (test_monitor.MonitorTests.test_missing_schema_fails) ... ok
+test_missing_table_fails (test_monitor.MonitorTests.test_missing_table_fails) ... ok
+test_profile_does_not_include_raw_keys (test_monitor.MonitorTests.test_profile_does_not_include_raw_keys) ... ok
+test_replay_is_idempotent (test_monitor.MonitorTests.test_replay_is_idempotent) ... ok
+test_report_exports (test_monitor.MonitorTests.test_report_exports) ... ok
+Ran 9 tests in 6.457s
+OK

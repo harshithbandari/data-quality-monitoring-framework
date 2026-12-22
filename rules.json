@@ -1,0 +1,20 @@
+{
+  "tables": {
+    "orders": {
+      "required_columns": ["order_id", "customer_id", "total_amount", "updated_at"],
+      "primary_key": ["order_id"],
+      "null_limits": {"order_id": 0, "customer_id": 0.01, "total_amount": 0, "updated_at": 0},
+      "ranges": {"total_amount": {"min": 0, "max": 10000}},
+      "freshness": {"column": "updated_at", "max_age_days": 1},
+      "volume": {"min_ratio": 0.75, "lookback_days": 7, "min_history": 3}
+    },
+    "customers": {
+      "required_columns": ["customer_id", "segment", "updated_at"],
+      "primary_key": ["customer_id"],
+      "null_limits": {"customer_id": 0, "segment": 0, "updated_at": 0},
+      "ranges": {},
+      "freshness": {"column": "updated_at", "max_age_days": 1},
+      "volume": {"min_ratio": 0.75, "lookback_days": 7, "min_history": 3}
+    }
+  }
+}

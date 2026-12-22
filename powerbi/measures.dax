@@ -1,0 +1,6 @@
+Total Checks = COUNTROWS(CheckResults)
+Passed Checks = COALESCE(CALCULATE([Total Checks], CheckResults[status] = "PASS"), 0)
+Failed Checks = COALESCE(CALCULATE([Total Checks], CheckResults[status] = "FAIL"), 0)
+Skipped Checks = COALESCE(CALCULATE([Total Checks], CheckResults[status] = "SKIP"), 0)
+Pass Rate = DIVIDE([Passed Checks], [Passed Checks] + [Failed Checks])
+Snapshot Rows = SUM(TableProfiles[row_count])

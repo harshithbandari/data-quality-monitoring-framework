@@ -1,0 +1,104 @@
+[
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_to_exist",
+    "column": "order_id",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "order_id",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_be_unique",
+    "column": "order_id",
+    "passed": false
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_to_exist",
+    "column": "customer_id",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "customer_id",
+    "passed": false
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_to_exist",
+    "column": "total_amount",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "total_amount",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_be_between",
+    "column": "total_amount",
+    "passed": false
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_to_exist",
+    "column": "updated_at",
+    "passed": true
+  },
+  {
+    "table_name": "orders",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "updated_at",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_to_exist",
+    "column": "customer_id",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "customer_id",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_values_to_be_unique",
+    "column": "customer_id",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_to_exist",
+    "column": "segment",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "segment",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_to_exist",
+    "column": "updated_at",
+    "passed": true
+  },
+  {
+    "table_name": "customers",
+    "expectation": "expect_column_values_to_not_be_null",
+    "column": "updated_at",
+    "passed": true
+  }
+]

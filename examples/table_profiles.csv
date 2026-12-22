@@ -1,0 +1,17 @@
+run_date,table_name,row_count
+2026-12-14,customers,30
+2026-12-14,orders,100
+2026-12-15,customers,30
+2026-12-15,orders,103
+2026-12-16,customers,30
+2026-12-16,orders,106
+2026-12-17,customers,30
+2026-12-17,orders,100
+2026-12-18,customers,30
+2026-12-18,orders,103
+2026-12-19,customers,30
+2026-12-19,orders,106
+2026-12-20,customers,30
+2026-12-20,orders,100
+2026-12-21,customers,30
+2026-12-21,orders,40

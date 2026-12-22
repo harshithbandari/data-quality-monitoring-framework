@@ -1,0 +1,145 @@
+run_date,table_name,rule,status,observed,threshold,detail
+2026-12-14,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-14,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-14,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-14,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-14,customers,volume_drop,SKIP,30.0,,Warm-up: 0 valid prior snapshots; need 3
+2026-12-14,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-14,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-14,orders,not_empty,PASS,100.0,1.0,Snapshot rows
+2026-12-14,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-14,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-14,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-14,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-14,orders,volume_drop,SKIP,100.0,,Warm-up: 0 valid prior snapshots; need 3
+2026-12-15,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-15,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-15,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-15,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-15,customers,volume_drop,SKIP,30.0,,Warm-up: 1 valid prior snapshots; need 3
+2026-12-15,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-15,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-15,orders,not_empty,PASS,103.0,1.0,Snapshot rows
+2026-12-15,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-15,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-15,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-15,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-15,orders,volume_drop,SKIP,103.0,,Warm-up: 1 valid prior snapshots; need 3
+2026-12-16,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-16,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-16,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-16,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-16,customers,volume_drop,SKIP,30.0,,Warm-up: 2 valid prior snapshots; need 3
+2026-12-16,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-16,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-16,orders,not_empty,PASS,106.0,1.0,Snapshot rows
+2026-12-16,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-16,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-16,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-16,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-16,orders,volume_drop,SKIP,106.0,,Warm-up: 2 valid prior snapshots; need 3
+2026-12-17,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-17,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-17,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-17,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-17,customers,volume_drop,PASS,30.0,22.5,Median of 3 quality-passing prior daily snapshots: 30
+2026-12-17,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-17,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-17,orders,not_empty,PASS,100.0,1.0,Snapshot rows
+2026-12-17,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-17,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-17,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-17,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-17,orders,volume_drop,PASS,100.0,77.25,Median of 3 quality-passing prior daily snapshots: 103
+2026-12-18,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-18,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-18,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-18,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-18,customers,volume_drop,PASS,30.0,22.5,Median of 4 quality-passing prior daily snapshots: 30
+2026-12-18,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-18,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-18,orders,not_empty,PASS,103.0,1.0,Snapshot rows
+2026-12-18,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-18,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-18,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-18,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-18,orders,volume_drop,PASS,103.0,76.125,Median of 4 quality-passing prior daily snapshots: 101.5
+2026-12-19,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-19,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-19,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-19,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-19,customers,volume_drop,PASS,30.0,22.5,Median of 5 quality-passing prior daily snapshots: 30
+2026-12-19,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-19,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-19,orders,not_empty,PASS,106.0,1.0,Snapshot rows
+2026-12-19,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-19,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-19,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-19,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-19,orders,volume_drop,PASS,106.0,77.25,Median of 5 quality-passing prior daily snapshots: 103
+2026-12-20,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-20,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-20,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-20,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-20,customers,volume_drop,PASS,30.0,22.5,Median of 6 quality-passing prior daily snapshots: 30
+2026-12-20,orders,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-20,orders,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-20,orders,not_empty,PASS,100.0,1.0,Snapshot rows
+2026-12-20,orders,null_rate:customer_id,PASS,0.0,0.01,Fraction of null or blank values
+2026-12-20,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-20,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-20,orders,value_range:total_amount,PASS,0.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-20,orders,volume_drop,PASS,100.0,77.25,Median of 6 quality-passing prior daily snapshots: 103
+2026-12-21,customers,duplicate_keys,PASS,0.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-21,customers,freshness,PASS,0.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-21,customers,not_empty,PASS,30.0,1.0,Snapshot rows
+2026-12-21,customers,null_rate:customer_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,customers,null_rate:segment,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,customers,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,customers,schema,PASS,0.0,0.0,Required columns present
+2026-12-21,customers,volume_drop,PASS,30.0,22.5,Median of 7 quality-passing prior daily snapshots: 30
+2026-12-21,orders,duplicate_keys,FAIL,1.0,0.0,Duplicate primary-key rows beyond first occurrence
+2026-12-21,orders,freshness,FAIL,3.0,1.0,Age in days of latest record; invalid timestamps: 0; future timestamps: False
+2026-12-21,orders,not_empty,PASS,40.0,1.0,Snapshot rows
+2026-12-21,orders,null_rate:customer_id,FAIL,0.05,0.01,Fraction of null or blank values
+2026-12-21,orders,null_rate:order_id,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,orders,null_rate:total_amount,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,orders,null_rate:updated_at,PASS,0.0,0.0,Fraction of null or blank values
+2026-12-21,orders,schema,PASS,0.0,0.0,Required columns present
+2026-12-21,orders,value_range:total_amount,FAIL,1.0,0.0,"Values must be numeric in [0, 10000]"
+2026-12-21,orders,volume_drop,FAIL,40.0,77.25,Median of 7 quality-passing prior daily snapshots: 103

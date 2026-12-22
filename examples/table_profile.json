@@ -1,0 +1,52 @@
+{
+  "orders": {
+    "row_count": 40,
+    "columns": {
+      "order_id": {
+        "null_count": 0,
+        "distinct_non_null_count": 39
+      },
+      "customer_id": {
+        "null_count": 2,
+        "distinct_non_null_count": 30
+      },
+      "total_amount": {
+        "null_count": 0,
+        "distinct_non_null_count": 40,
+        "numeric_profile": {
+          "parsed_count": 40,
+          "min": -20.0,
+          "max": 119.75,
+          "median": 66.125
+        }
+      },
+      "updated_at": {
+        "null_count": 0,
+        "distinct_non_null_count": 1,
+        "valid_date_count": 40,
+        "latest_date": "2026-12-18"
+      }
+    },
+    "duplicate_key_rows": 1
+  },
+  "customers": {
+    "row_count": 30,
+    "columns": {
+      "customer_id": {
+        "null_count": 0,
+        "distinct_non_null_count": 30
+      },
+      "segment": {
+        "null_count": 0,
+        "distinct_non_null_count": 2
+      },
+      "updated_at": {
+        "null_count": 0,
+        "distinct_non_null_count": 1,
+        "valid_date_count": 30,
+        "latest_date": "2026-12-21"
+      }
+    },
+    "duplicate_key_rows": 0
+  }
+}
